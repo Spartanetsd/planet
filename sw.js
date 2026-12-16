@@ -1,5 +1,5 @@
 // Офлайн-кеш: усі файли застосунку зберігаються після першого відкриття
-const CACHE = 'sonyachna-1a27da1f78a';
+const CACHE = 'sonyachna-1a27e1de921';
 const FILES = ['./', 'apple-touch-icon.png', 'callisto.jpg', 'charon.jpg', 'deimos.jpg', 'earth_data.jpg', 'earth_day.jpg', 'earth_night.jpg', 'europa.jpg', 'ganymede.jpg', 'icon-192.png', 'icon-512.png', 'index.html', 'io.jpg', 'jupiter.jpg', 'manifest.webmanifest', 'mars.jpg', 'mars_normal.jpg', 'mercury.jpg', 'mercury_normal.jpg', 'milkyway.jpg', 'moon.jpg', 'moon_normal.jpg', 'neptune.jpg', 'phobos.jpg', 'pluto.jpg', 'saturn.jpg', 'saturn_ring.png', 'stars.json', 'sun.jpg', 'triton.jpg', 'uranus.jpg', 'venus.jpg'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
