@@ -2,7 +2,7 @@
 // Сторінка береться з мережі (щоб оновлення з GitHub Pages приходили одразу), а коли мережі немає — з кешу.
 // Текстури й дані — з кешу. Відсутній файл ніколи не підмінюється сторінкою index.html.
 const PREFIX = 'sonyachna-';
-const CACHE = 'sonyachna-v2-1a2a6bec941';
+const CACHE = 'sonyachna-v2-1a2ac1e7dbe';
 const FILES = ['./', 'apple-touch-icon-v2.png', 'callisto.jpg', 'charon.jpg', 'deimos.jpg', 'earth_data.jpg', 'earth_day.jpg', 'earth_night.jpg', 'europa.jpg', 'ganymede.jpg', 'icon-v2-192.png', 'icon-v2-512.png', 'icon-v2-maskable.png', 'index.html', 'io.jpg', 'jupiter.jpg', 'jupiter_4k.jpg', 'manifest.webmanifest', 'mars.jpg', 'mars_normal.jpg', 'mercury.jpg', 'mercury_normal.jpg', 'milkyway.jpg', 'moon.jpg', 'moon_normal.jpg', 'neptune.jpg', 'phobos.jpg', 'pluto.jpg', 'saturn.jpg', 'saturn_4k.jpg', 'saturn_ring.png', 'splash-earth.webp', 'stars.json', 'sun.jpg', 'tour-asteroids.webp', 'tour-earth.webp', 'tour-europa.webp', 'tour-home.webp', 'tour-jupiter.webp', 'tour-mars.webp', 'tour-moon.webp', 'tour-neptune.webp', 'tour-saturn.webp', 'tour-sun.webp', 'triton.jpg', 'uranus.jpg', 'venus.jpg'];
 self.addEventListener('install', (e) => {
   // file by file and past the HTTP cache: one missing file must not stop the rest
